@@ -1,10 +1,11 @@
 # AI-Portfolio-Nichelle-Graf
-Applied AI and Robotics Portfolio - Houston City College
-# NLP Course Portfolio — ITAI 2373
+Bachelor of Applied Technology - AI and Robotics |
+Houston City College
+## Natural Language Processing: NLP Course Portfolio — ITAI 2373
 
 **Natural Language Processing | Spring 2026**
-Applied Artificial Intelligence & Robotics · Houston City College
-Professor Anna Devarakonda
+
+**Professor** Anna Devarakonda
 
 > *Bridging the gap between humans and machine.*
 
@@ -201,11 +202,5 @@ python -m spacy download en_core_web_sm
 ```
 
 ---
-
-## About
-
-**Nichelle Graf** — Applied AI & Robotics, Houston City College
-**Course:** ITAI 2373 — Natural Language Processing | Spring 2026
-**Professor:** Anna Devarakonda
 
 → [Main Portfolio](https://github.com/Nichelleg/AI-Portfolio-Nichelle-Graf)
